@@ -26,7 +26,7 @@ This project implements an **end-to-end machine learning system** designed to su
 ---
 
 ## 🎯 Business Objectives
-
+<h1>1. Freight Cost Prediction (Regression)</h1>
 <h2>Objective:</h2>
 <p>
   Predict the expected freight cost for a vendor invoice using quantity,
